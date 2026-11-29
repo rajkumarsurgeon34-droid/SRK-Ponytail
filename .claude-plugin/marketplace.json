@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "srk-ponytail",
+  "description": "SRK Ponytail \u2014 Dr. M. Rajkumar's copy of Ponytail (lazy senior dev mode). The best code is the code you never wrote.",
+  "owner": {
+    "name": "Dr. M. Rajkumar",
+    "url": "https://github.com/rajkumarsurgeon34-droid"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "description": "Forces the laziest solution that works. YAGNI, stdlib first, one line over fifty.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
